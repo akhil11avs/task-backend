@@ -18,13 +18,11 @@ npm install
 ```
 
 ### 2. Environment Variables Configuration
-Create a `.env` file in the `backend/` directory (note that `.env` is ignored by Git in `.gitignore`):
-```env
-PORT=5001
-CLIENT_URL=http://localhost:3000
+Copy the template environment file to `.env` and configure the variables accordingly:
+```bash
+cp .env.example .env
 ```
-* `PORT`: The port on which the Express & WebSocket server will listen (defaults to `5001`).
-* `CLIENT_URL`: The origin URL of the React frontend to configure CORS policies.
+Refer to `.env.example` for the list of required variables.
 
 ### 3. Run the Server
 To start the application in development/production mode:
